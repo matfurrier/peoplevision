@@ -24,11 +24,11 @@ Indicadores operacionais de folha de pagamento e gestão de pessoas, com filtro 
 
 ### Comparação Comercial
 
-Indicador de eficiência entre custo de folha de pagamento e margem bruta comercial, comparado por colaborador (supervisor) e regional, com status de saúde e alternância de visão por abas.
+Indicador de eficiência comercial comparado por colaborador (supervisor) e regional, com classificação de status e alternância de visão por abas.
 
 | Página | Rota | Descrição |
 |--------|------|-----------|
-| Comparativo | `/comparacao-comercial` | KPIs de faturamento, custo de folha, resultado e % Folha/Margem Bruta; ranking por colaborador/regional com status Saudável/Atenção/Crítico, busca e paginação |
+| Comparativo | `/comparacao-comercial` | KPIs comerciais consolidados; ranking por colaborador/regional com classificação de status, busca e paginação |
 
 ### Mindsight — RH Estratégico com IA
 
