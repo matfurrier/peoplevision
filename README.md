@@ -24,11 +24,11 @@ Indicadores operacionais de folha de pagamento e gestão de pessoas, com filtro 
 
 ### Comparação Comercial
 
-Análise de desempenho de vendas e margens por produto, filial e período, com indicadores de status e gráficos de barras/donut.
+Indicador de eficiência entre custo de folha de pagamento e margem bruta comercial, comparado por colaborador (supervisor) e regional, com status de saúde e alternância de visão por abas.
 
 | Página | Rota | Descrição |
 |--------|------|-----------|
-| Comparativo | `/comparacao-comercial` | Comparação de receita, margem e volume entre períodos |
+| Comparativo | `/comparacao-comercial` | KPIs de faturamento, custo de folha, resultado e % Folha/Margem Bruta; ranking por colaborador/regional com status Saudável/Atenção/Crítico, busca e paginação |
 
 ### Mindsight — RH Estratégico com IA
 
@@ -39,7 +39,7 @@ Módulo de gestão estratégica de pessoas orientado por dados e inteligência a
 - Gestão de vagas com status, urgência e funil de candidatos
 - Pipeline Kanban visual por etapa (triagem → contratado)
 - Score preditivo de candidatos (0–100) com alinhamento cultural
-- Upload de currículo em PDF com análise de aderência via IA (Claude)
+- Upload de currículo em PDF ou Word (DOCX) com análise de aderência via IA (OpenAI GPT-4o-mini)
 - Geração automática de relatório de fit para cada candidato
 - KPIs: vagas abertas, candidatos em processo, taxa de conversão, tempo médio de contratação
 
@@ -79,7 +79,7 @@ Módulo de gestão estratégica de pessoas orientado por dados e inteligência a
 ## Funcionalidades Transversais
 
 - **Filtro de Período Avançado** — Seleção por intervalo (mês/ano) com atalhos rápidos, aplicado globalmente em todas as páginas do dashboard de RH
-- **Integração com IA (Claude)** — Análise de currículos, geração de relatórios comportamentais e scoring preditivo
+- **Integração com IA (OpenAI GPT-4o-mini)** — Análise de currículos, geração de relatórios comportamentais e scoring preditivo
 - **Links Públicos Tokenizados** — Testes DISC acessíveis sem autenticação via `/assessment/[token]`
 - **Exportação para PDF** — Relatórios comportamentais gerados client-side com layout profissional
 - **Fallback para dados mock** — Todos os módulos Mindsight funcionam com dados simulados quando o BD está indisponível
@@ -95,7 +95,7 @@ Módulo de gestão estratégica de pessoas orientado por dados e inteligência a
 | Frontend | Next.js 15, React 19, TypeScript |
 | UI | ShadCN UI, Tailwind CSS |
 | Gráficos | Recharts |
-| IA | Anthropic Claude (análise de currículos e perfis) |
+| IA | OpenAI GPT-4o-mini (análise de currículos e perfis) |
 | Banco (destino) | PostgreSQL |
 | Banco (origem) | SQL Server (VetorH) |
 | ETL | Python (pyodbc, psycopg2, pandas) |
